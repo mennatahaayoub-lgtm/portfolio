@@ -1,0 +1,54 @@
+/* =========================================================
+   responsive.css — breakpoints
+   ========================================================= */
+
+/* ---- Laptop / small desktop ---- */
+@media (max-width: 1100px) {
+  .hero-inner { gap: var(--space-md); }
+}
+
+/* ---- Tablet ---- */
+@media (max-width: 880px) {
+  .nav-inner { padding: 1rem 1.4rem; }
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-cta { justify-content: center; }
+  .hero-visual { order: -1; margin-bottom: 1rem; }
+  .profile-orb { width: 240px; height: 240px; }
+  .profile-initials { font-size: 3rem; }
+
+  .about-grid { grid-template-columns: 1fr; }
+  .timeline-item { flex-direction: column; }
+  .section { padding: var(--space-lg) 1.4rem; }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 560px) {
+  .section-title { font-size: 1.6rem; margin-bottom: var(--space-md); }
+  .hero { padding-top: 5.5rem; }
+  .hero-name { font-size: 2.4rem; }
+  .hero-cta { flex-direction: column; align-items: stretch; }
+  .btn { justify-content: center; }
+
+  .profile-orb { width: 200px; height: 200px; }
+  .orb-chip { font-size: 0.68rem; padding: 0.3rem 0.7rem; }
+  .chip-1 { left: -2%; }
+  .chip-2 { right: -4%; }
+
+  .glass-card { border-radius: var(--radius-md); }
+  .testimonial-card { padding: 2rem 1.4rem; }
+  .contact-card { flex-direction: column; text-align: center; }
+  .education-card { flex-direction: column; text-align: center; }
+  .timeline-item { padding: 1.6rem; }
+
+  .back-to-top { bottom: 1.2rem; right: 1.2rem; width: 42px; height: 42px; }
+  .deco-ray { display: none; }
+}
+
+/* ---- Very small ---- */
+@media (max-width: 360px) {
+  .nav-brand { font-size: 1.25rem; }
+  .hero-name { font-size: 2rem; }
+}
